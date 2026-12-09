@@ -14,3 +14,4 @@ Raw files in `data/raw/` are never modified.
 | 7 | 2026-11-26 | September 1991 has no records (gap 1991-08-30 to 1991-10-01). Limits time-based analysis. | 527 | 527 | No |
 | 8 | 2026-11-26 | Created `data/processed/water_treatment_clean.csv` with `src/cleaning.py`: named columns, `?` read as missing, dates parsed, rows sorted by date, original position kept in `file_row`. No values imputed or removed. | 527 | 527 | No |
 | 9 | 2026-12-09 | Computed whole-plant removal (E to S) for BOD, COD, SS on paired days (n=496/506/522). Validated against RD-DBO-G, RD-DQO-G, RD-SS-G: max difference 0.28 points, 0 days over the 1-point rule. Two negative-removal days (BOD, COD) kept and flagged. | 527 | 527 | No |
+| 10 | 2026-12-09 | Bootstrap 95% CIs for median removal (10,000 resamples, seed 42): BOD 89.8-90.6, COD 78.3-79.8, SS 90.4-91.1. Assumes independent days (limitation). | 527 | 527 | No |
